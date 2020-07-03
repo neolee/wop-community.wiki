@@ -54,9 +54,7 @@ scoop install innounp dark
 答：依次运行以下命令：
 ```shell
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall.sh)"
-
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-
 brew update && brew doctor
 ```
 
