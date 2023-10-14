@@ -64,3 +64,19 @@ brew update && brew doctor
 > https://mirror.tuna.tsinghua.edu.cn/help/pypi/
 
 按里面的提示换用镜像源下载安装通常就没问题了。
+
+### 与运行 `python` `pip` 等命令有关的错误
+
+如果环境是 Windows的话，先安装一个 [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3)，运行 PowerShell 命令行，一条一条地执行下面的命令，把每一条的结果附在你的问题中，这会极大帮助我们判断问题的原因：
+```
+Get-Command python
+Get-Command python3
+Get-Command pip
+Get-Command pip3
+python -V
+python3 -V
+pip -V
+pip3 -V
+```
+
+如果环境是 Linux 或 macOS，将上面命令中的 `Get-Command` 换成 `which`。
